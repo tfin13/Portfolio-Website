@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trevor Finley | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Trevor Finley</h1>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button id="darkModeToggle">DarkMode</button>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I’m a U.S. Air Force veteran turned software engineer, driven by a passion for solving complex problems through technology. My six years of service taught me discipline, adaptability, and a mission‑focused mindset that now powers my approach to development.</p>
+    <p>After earning my Software Engineering degree from DeVry University, I’ve built hands‑on experience in Python, Java, C#, SQL, and cloud technologies. I also work extensively with HTML, CSS, and JavaScript to design responsive, user‑friendly web applications.</p>
+    <p>I thrive in collaborative environments and enjoy building projects that challenge me to think critically and innovate. My goal is to continuously learn, contribute, and deliver impactful solutions through technology.</p>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <ul class="education-list">
+  <li>
+    <div class="edu-entry">
+      <strong>B.S. in Software Engineering</strong>
+      <p>DeVry University</p>
+      <p class="badge">Magna Cum Laude · GPA: 3.8</p>
+    </div>
+  </li>
+  <li>
+    <div class="edu-entry">
+      <strong>A.S. in Information Technology & Networking</strong>
+      <p>DeVry University</p>
+      <p class="badge">With Honors · GPA: 3.8</p>
+    </div>
+  </li>
+  <li>
+    <div class="edu-entry">
+      <strong>Certificate in Programming Essentials</strong>
+      <p>DeVry University</p>
+      <p class="badge">With Honors · GPA: 3.8</p>
+    </div>
+  </li>
+</ul>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <p>Here are the tools and technologies I’ve worked with to build projects and solve problems:</p>
+    <div class="skills-grid">
+      <div class="skill">Python 🐍</div>
+      <div class="skill">Java ☕</div>
+      <div class="skill">C# 🔧</div>
+      <div class="skill">JavaScript ⚡</div>
+      <div class="skill">HTML & CSS 🎨</div>
+      <div class="skill">SQL 🗄️</div>
+      <div class="skill">Flask 🌐</div>
+      <div class="skill">ASP.NET MVC 🖥️</div>
+      <div class="skill">Bootstrap 📐</div>
+      <div class="skill">Cloud Basics ☁️</div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+      <article class="project-card">
+        <h3>Gym Workout Tracker App</h3>
+        <p><strong>Role:</strong> Solo Developer</p>
+        <p><strong>Tech Stack:</strong> C#, ASP.NET MVC, SQL Server, Entity Framework, Visual Studio</p>
+        <ul>
+          <li>Built a workout tracking app to log exercises, create routines, and monitor progress.</li>
+          <li>Implemented authentication, session logging, and progress charts.</li>
+          <li>Used Entity Framework with SQL Server for CRUD operations.</li>
+          <li>Designed UI with Razor Views following MVC for clean separation of concerns.</li>
+          <li>Completed unit testing and debugging for accuracy and functionality.</li>
+        </ul>
+      </article>
+
+      <article class="project-card">
+        <h3>Finance Dashboard 💰📊</h3>
+        <p><strong>Role:</strong> Solo Developer</p>
+        <p><strong>Tech Stack:</strong> Python (Flask, SQLAlchemy), HTML, CSS, Bootstrap, Matplotlib, SQLite</p>
+        <ul>
+          <li>Built a full-stack web app to track personal finances.</li>
+          <li>Added transactions with amount, category, and description.</li>
+          <li>Displayed transactions in a clean Bootstrap table.</li>
+          <li>Generated pie charts of spending by category using Matplotlib.</li>
+          <li>Implemented dark mode toggle and summary section for total spending.</li>
+        </ul>
+        <p>
+          <a href="https://github.com/tfin13/finance-dashboard" target="_blank">View on GitHub</a> |
+          <a href="https://finance-dashboard-hze8.onrender.com" target="_blank">Live Demo</a>
+        </p>
+      </article>
+
+      <article class="project-card">
+        <h3>Portfolio Website</h3>
+        <p><strong>Tech Stack:</strong> HTML, CSS, JavaScript</p>
+        <ul>
+          <li>Designed and developed a responsive portfolio site to showcase projects and skills.</li>
+          <li>Implemented dark mode toggle, smooth scrolling, and fade‑in animations for polished UX.</li>
+          <li>Deployed and maintained the site to ensure accessibility and professional presentation.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:trevorfinley9@gmail.com">trevorfinley9@gmail.com</a></p>
+    <p>GitHub: <a href="https://github.com/tfin13" target="_blank">github.com/tfin13</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/trevor-finley13/" target="_blank">linkedin.com/in/trevor-finley13</a></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Trevor Finley. All rights reserved.</p>
+  </footer>
+  <script>
+  document.getElementById("darkModeToggle").addEventListener("click", () => {
+    document.body.classList.toggle("dark");
+  });
+</script>
+</body>
+</html>

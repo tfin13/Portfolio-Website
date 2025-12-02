@@ -1,0 +1,239 @@
+:root {
+  --background-light: #f4f4f9;
+  --background-dark: #222;
+  --text-light: #f4f4f9;
+  --text-dark: #333;
+
+  --accent: #007acc;
+  --accent-hover: #005fa3;
+
+  --secondary: #e67e22;
+  --secondary-hover: #cf711f;
+
+  --card-light: #fff;
+  --card-dark: #333;
+  --border-light: #ddd;
+  --border-dark: #555;
+}
+
+/* Global */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background: var(--background-light);
+  color: var(--text-dark);
+  scroll-behavior: smooth;
+}
+
+/* Header */
+header {
+  background: var(--background-dark);
+  color: var(--text-light);
+  padding: 1rem;
+  text-align: center;
+}
+
+/* Nav */
+nav ul {
+  list-style: none;
+  padding: 0;
+}
+nav ul li {
+  display: inline;
+  margin: 0 10px;
+}
+nav ul li a {
+  color: var(--text-light);
+  text-decoration: none;
+}
+nav ul li a:hover {
+  color: var(--secondary);
+}
+
+/* Sections */
+section {
+  padding: 2rem;
+}
+h2 {
+  margin-bottom: 1rem;
+  position: relative;
+}
+h2::after {
+  content: "";
+  display: block;
+  width: 50px;
+  height: 3px;
+  background: var(--accent);
+  margin-top: 5px;
+}
+
+/* Education */
+.education-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.education-list li {
+  background: var(--card-light);
+  border: 1px solid var(--border-light);
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+.edu-entry {
+  display: flex;
+  flex-direction: column;
+}
+.edu-entry strong {
+  font-size: 1.1rem;
+  margin-bottom: 0.25rem;
+}
+.edu-entry p {
+  margin: 0.25rem 0;
+}
+.badge {
+  font-size: 0.85rem;
+  margin-top: 0.5rem;
+  display: block;
+  padding: 0.3rem 0.6rem;
+  border-radius: 4px;
+  color: var(--accent);
+  background: none;
+}
+.badge {
+  background: var(--accent);
+  color: var(--text-light);
+  padding: 0.3rem 0.6rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  margin-top: 0.5rem;
+}
+
+/* Skills */
+.skills-grid {
+  display: grid;}
+
+/* Education Fix */
+.education-list li {
+  background: var(--card-light);
+  border: 1px solid var(--border-light);
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  font-weight: 500;
+  text-align: center;
+}
+.education-list li strong {
+  display: block;
+  margin-bottom: 0.25rem;
+}
+.badge {
+  display: block;
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+  color: var(--accent);
+  background: none;
+  padding: 0;
+}
+
+/* Skills Grid Fix */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.skill {
+  background: var(--card-light);
+  border: 1px solid var(--border-light);
+  border-radius: 6px;
+  padding: 0.75rem;
+  text-align: center;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+.skill:hover {
+  background: var(--secondary);
+  color: var(--text-light);
+}
+
+/* Projects Grid + Card Styling */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+.project-card {
+  background: var(--card-light);
+  border: 1px solid var(--border-light);
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.project-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+}
+.project-card h3 {
+  margin-top: 0;
+}
+.project-card ul {
+  padding-left: 1.2rem;
+  margin-top: 0.5rem;
+}
+
+#darkModeToggle {
+  background: var(--accent);
+  color: var(--text-light);
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: background 0.3s ease;
+}
+#darkModeToggle:hover {
+  background: var(--accent-hover);
+}
+
+/* Dark Mode Support */
+body.dark .education-list li,
+body.dark .skill,
+body.dark .project-card {
+  background: var(--card-dark);
+  border-color: var(--border-dark);
+  color: var(--text-light);
+}
+/* Dark Mode Global */
+body.dark {
+  background: var(--background-dark);
+  color: var(--text-light);
+}
+
+/* Header, Nav, Footer */
+body.dark header,
+body.dark footer {
+  background: var(--background-light);
+  color: var(--text-dark);
+}
+body.dark nav ul li a {
+  color: var(--text-dark);
+}
+body.dark nav ul li a:hover {
+  color: var(--accent);
+}
+
+/* Section Headings and Text */
+body.dark section,
+body.dark h2,
+body.dark p {
+  color: var(--text-light);
+}
+
+/* Badge Fix */
+body.dark .badge {
+  color: var(--secondary);
+  background: none;
+}
